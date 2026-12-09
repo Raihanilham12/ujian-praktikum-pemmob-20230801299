@@ -4,7 +4,7 @@
 * **Nama Lengkap:** [Muhammad Raihan Ilham]
 * **NIM:** 20230801299
 * **Kategori NIM:** NIM Ganjil (Paket 1 - Katalog Buku)
-* **Kelas:** [Isi Kelas Anda, misal: CR001]
+* **Kelas:** [KH001]
 * **Program Studi:** Teknik Informatika - Universitas Esa Unggul
 
 ---
